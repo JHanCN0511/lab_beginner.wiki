@@ -24,5 +24,5 @@
 <br>
 
 #### Wiki目录
-- test-1
+- [1.1-实验耗材](https://github.com/JHanCN0511/lab_beginner/wiki/1.1%E2%80%90%E5%AE%9E%E9%AA%8C%E8%80%97%E6%9D%90)
 - test-2
