@@ -43,3 +43,6 @@
 - [5.1‐[娱乐]免费视频网站](https://github.com/JHanCN0511/lab_beginner/wiki/5.1%E2%80%90%5B%E5%A8%B1%E4%B9%90%5D%E5%85%8D%E8%B4%B9%E8%A7%86%E9%A2%91%E7%BD%91%E7%AB%99)
 - [6.1‐意见反馈](https://github.com/JHanCN0511/lab_beginner/wiki/6.1%E2%80%90%E6%84%8F%E8%A7%81%E5%8F%8D%E9%A6%88)
 - [x‐Markdown模板](https://github.com/JHanCN0511/lab_beginner/wiki/x%E2%80%90Markdown%E6%A8%A1%E6%9D%BF)
+
+<br> <br>  [科研趣闻，不是技巧！！]
+![科研小技巧-1）](https://github.com/JHanCN0511/lab_beginner/assets/124904814/d250f068-00b5-40ec-8d9a-96676eed6125)
