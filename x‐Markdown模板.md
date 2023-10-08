@@ -10,3 +10,7 @@ The size of inserted image is suggested to have a **width of 800 or 600**, and i
 ``` HTML
 <img src="https://github.com/favicon.ico" width="48">
 ```
+<img src="https://c4.wallpaperflare.com/wallpaper/623/195/798/im-yoona-girls-generation-snsd-yoona-korean-women-k-pop-hd-wallpaper-preview.jpg" width="50">
+<img src="https://c4.wallpaperflare.com/wallpaper/623/195/798/im-yoona-girls-generation-snsd-yoona-korean-women-k-pop-hd-wallpaper-preview.jpg" width="100">
+<img src="https://c4.wallpaperflare.com/wallpaper/623/195/798/im-yoona-girls-generation-snsd-yoona-korean-women-k-pop-hd-wallpaper-preview.jpg" width="200">
+<img src="https://c4.wallpaperflare.com/wallpaper/623/195/798/im-yoona-girls-generation-snsd-yoona-korean-women-k-pop-hd-wallpaper-preview.jpg" width="400">
